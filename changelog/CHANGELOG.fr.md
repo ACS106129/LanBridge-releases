@@ -5,6 +5,12 @@ Toutes les modifications notables de LanBridge sont consignées ici.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et les versions
 suivent le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [1.2.10] - 2027-01-02
+
+### Modifié
+
+- Mettre à jour LanBridge ne termine plus la session : le VPN et toutes les connexions restent actifs et LanBridge reprend la session à sa réouverture, à partir de la mise à jour qui suivra celle-ci.
+
 ## [1.2.9] - 2027-01-02
 
 ### Modifié

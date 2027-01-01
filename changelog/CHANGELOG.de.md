@@ -5,6 +5,12 @@ Alle nennenswerten Änderungen an LanBridge werden hier festgehalten.
 Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die
 Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.2.10] - 2027-01-02
+
+### Geändert
+
+- Ein Update von LanBridge beendet die Sitzung nicht mehr: Das VPN und alle Verbindungen bleiben bestehen, und LanBridge übernimmt die Sitzung beim nächsten Öffnen wieder, ab dem Update nach diesem.
+
 ## [1.2.9] - 2027-01-02
 
 ### Geändert

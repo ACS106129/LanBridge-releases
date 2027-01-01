@@ -5,6 +5,12 @@ LanBridge 所有值得記下來的變更都在這裡。
 格式依循 [Keep a Changelog](https://keepachangelog.com/zh-TW/1.1.0/)，版本號依循
 [語意化版本](https://semver.org/lang/zh-TW/)。
 
+## [1.2.10] - 2027-01-02
+
+### 變更
+
+- 更新 LanBridge 不再中斷連線：VPN 和所有連線都會保持，重新開啟 LanBridge 後自動接回，從這一版的下一次更新開始生效。
+
 ## [1.2.9] - 2027-01-02
 
 ### 變更
