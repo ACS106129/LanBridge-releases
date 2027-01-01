@@ -5,6 +5,14 @@ Toutes les modifications notables de LanBridge sont consignées ici.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et les versions
 suivent le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [1.2.6] - 2027-01-01
+
+### Modifié
+
+- Arrêter une session et maintenir le routage des sites listés demande beaucoup moins d’attente lorsqu’un serveur de noms est lent ou muet, car les adresses sont recherchées ensemble et non l’une après l’autre.
+- Démarrer une session prend moins de temps, car les sites sont recherchés ensemble et OpenVPN est joint plus tôt.
+- L’application utilise moins de mémoire, ne charge que la langue affichée et vérifie les gros fichiers de jeu et de patch sans les lire en entier.
+
 ## [1.2.5] - 2027-01-01
 
 ### Corrigé
