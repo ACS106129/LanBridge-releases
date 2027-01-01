@@ -5,6 +5,12 @@ Alle nennenswerten Änderungen an LanBridge werden hier festgehalten.
 Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die
 Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.2.8] - 2027-01-01
+
+### Geändert
+
+- Ein Update von OpenVPN oder WireGuard lässt sich auch während einer Sitzung im Hauptfenster installieren: Die Schaltfläche lädt es herunter, trennt dann die Verbindung und installiert es.
+
 ## [1.2.7] - 2027-01-01
 - Die Animationen laufen unabhängig vom Bildschirm mit 60 Bildern pro Sekunde und pausieren, solange andere Fenster die App ganz verdecken, etwa ein Vollbildspiel, sodass eine Sitzung dann weniger Prozessorzeit braucht.
 
