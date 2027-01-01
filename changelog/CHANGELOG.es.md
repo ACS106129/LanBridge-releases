@@ -5,6 +5,18 @@ Todos los cambios notables de LanBridge se registran aquí.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es/1.1.0/) y las versiones
 siguen el [versionado semántico](https://semver.org/lang/es/).
 
+## [1.2.7] - 2027-01-01
+
+### Cambiado
+
+- La ventana se abre antes, porque la aplicación se compila de antemano y un Warcraft III que falta se busca en segundo plano.
+- La ventana sigue respondiendo cuando llegan muchas líneas a la vez a un registro de actividad largo, y la lista de programas en ejecución a los que asociarse aparece antes.
+- Conectar y detener lleva menos tiempo cuando se enrutan muchos sitios, porque las rutas se añaden y se quitan directamente en lugar de iniciar un comando de Windows para cada una.
+
+### Corregido
+
+- Una conexión cerrada justo antes de que su programa se sumara a la sesión ya no deja su puerto asignado al destino.
+
 ## [1.2.6] - 2027-01-01
 
 ### Cambiado

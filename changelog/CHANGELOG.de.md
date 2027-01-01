@@ -5,6 +5,18 @@ Alle nennenswerten Änderungen an LanBridge werden hier festgehalten.
 Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die
 Versionsnummern folgen [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.2.7] - 2027-01-01
+
+### Geändert
+
+- Das Fenster öffnet sich früher, da die App vorab kompiliert ist und ein fehlendes Warcraft III im Hintergrund gesucht wird.
+- Das Fenster bleibt bedienbar, wenn viele Zeilen auf einmal in ein langes Aktivitätsprotokoll kommen, und die Liste der laufenden Programme zum Anhängen erscheint früher.
+- Verbinden und Beenden dauern bei vielen gerouteten Websites kürzer, da Routen direkt hinzugefügt und entfernt werden, statt für jede einen Windows-Befehl zu starten.
+
+### Behoben
+
+- Eine Verbindung, die kurz vor der Aufnahme ihres Programms in die Sitzung geschlossen wurde, lässt ihren Port nicht mehr dem Ziel zugeordnet.
+
 ## [1.2.6] - 2027-01-01
 
 ### Geändert
