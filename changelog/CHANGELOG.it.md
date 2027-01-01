@@ -5,6 +5,14 @@ Tutte le modifiche rilevanti di LanBridge sono registrate qui.
 Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e le versioni
 seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.2.9] - 2027-01-02
+
+### Modificato
+
+- La connessione non aspetta più sei secondi quando il server DNS della VPN non risponde, perché il successivo viene interrogato dopo 0,4 secondi.
+- Controllare se il gioco è stato chiuso richiede circa un quarto del tempo di processore di prima.
+- Il primo suono di un pulsante non blocca più la finestra, e il sintetizzatore si chiude dopo 30 secondi di silenzio.
+
 ## [1.2.8] - 2027-01-01
 
 ### Modificato
