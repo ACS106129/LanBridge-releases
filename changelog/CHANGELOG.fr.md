@@ -5,6 +5,14 @@ Toutes les modifications notables de LanBridge sont consignées ici.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et les versions
 suivent le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [1.2.5] - 2027-01-01
+
+### Corrigé
+
+- OpenVPN n’occupe plus une partie d’un cœur du processeur pendant toute une session alors que rien n’est transmis.
+- Une session utilise moins le processeur, car la liste des programmes en cours est lue bien moins souvent et les animations de la fenêtre s’arrêtent lorsqu’elle est réduite ou dans la zone de notification.
+- Les programmes que la cible n’a pas lancés ne rejoignent plus sa session par hasard et ne maintiennent plus le tunnel après sa fermeture.
+
 ## [1.2.4] - 2026-11-07
 
 ### Modifié
