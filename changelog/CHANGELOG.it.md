@@ -6,6 +6,7 @@ Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e le v
 seguono il [versionamento semantico](https://semver.org/lang/it/).
 
 ## [1.2.7] - 2027-01-01
+- Le animazioni vanno a 60 fotogrammi al secondo su qualsiasi schermo e si fermano mentre altre finestre coprono del tutto l’app, come un gioco a schermo intero, e così una sessione usa meno il processore.
 
 ### Modificato
 

@@ -6,6 +6,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e as
 seguem o [versionamento semântico](https://semver.org/lang/pt-BR/).
 
 ## [1.2.7] - 2027-01-01
+- As animações rodam a 60 quadros por segundo em qualquer tela e pausam enquanto outras janelas cobrem o aplicativo por completo, como um jogo em tela cheia, e assim uma sessão usa menos processador.
 
 ### Alterado
 

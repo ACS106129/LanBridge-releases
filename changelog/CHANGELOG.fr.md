@@ -6,6 +6,7 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et les v
 suivent le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [1.2.7] - 2027-01-01
+- Les animations tournent à 60 images par seconde quel que soit l’écran et s’arrêtent lorsque d’autres fenêtres recouvrent entièrement l’application, comme un jeu en plein écran, et une session utilise alors moins le processeur.
 
 ### Modifié
 
